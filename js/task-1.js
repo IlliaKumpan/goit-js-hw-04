@@ -7,7 +7,7 @@ function isEnoughCapacity(products, containerSize) {
         countProduct += arg;
     }
 
-    if (countProduct < containerSize) {
+    if (countProduct <= containerSize) {
         return true;
     } else { return false; }
 }
